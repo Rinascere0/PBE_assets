@@ -1,0 +1,1574 @@
+{
+ "clips": {
+  "common:attract": {
+   "file": "clips/common-attract.json",
+   "hit": 0,
+   "n": 18,
+   "sheet": "sheets/pras-status.png"
+  },
+  "common:burn": {
+   "file": "clips/common-burn.json",
+   "hit": 0,
+   "n": 7,
+   "sheet": "sheets/pras-status-2.png"
+  },
+  "common:confusion": {
+   "file": "clips/common-confusion.json",
+   "hit": 0,
+   "n": 17,
+   "sheet": "sheets/pras-status-3.png"
+  },
+  "common:frozen": {
+   "file": "clips/common-frozen.json",
+   "hit": 0,
+   "n": 8,
+   "sheet": "sheets/pras-status-4.png"
+  },
+  "common:hail": {
+   "file": "clips/common-hail.json",
+   "hit": 5,
+   "n": 30,
+   "sheet": "sheets/016-ice01.png"
+  },
+  "common:healthdown": {
+   "file": "clips/common-healthdown.json",
+   "hit": 2,
+   "n": 8,
+   "sheet": null
+  },
+  "common:healthup": {
+   "file": "clips/common-healthup.json",
+   "hit": 2,
+   "n": 10,
+   "sheet": "sheets/pras-recovery.png"
+  },
+  "common:megaevolution": {
+   "file": "clips/common-megaevolution.json",
+   "hit": 7,
+   "n": 43,
+   "sheet": "sheets/pras-megaevo.png"
+  },
+  "common:paralysis": {
+   "file": "clips/common-paralysis.json",
+   "hit": 1,
+   "n": 13,
+   "sheet": "sheets/pras-status-5.png"
+  },
+  "common:poison": {
+   "file": "clips/common-poison.json",
+   "hit": 1,
+   "n": 20,
+   "sheet": "sheets/pras-status-6.png"
+  },
+  "common:protect": {
+   "file": "clips/common-protect.json",
+   "hit": 0,
+   "n": 17,
+   "sheet": "sheets/pras-protect.png"
+  },
+  "common:rain": {
+   "file": "clips/common-rain.json",
+   "hit": 3,
+   "n": 30,
+   "sheet": "sheets/pras-weather.png"
+  },
+  "common:sandstorm": {
+   "file": "clips/common-sandstorm.json",
+   "hit": 0,
+   "n": 20,
+   "sheet": null
+  },
+  "common:sleep": {
+   "file": "clips/common-sleep.json",
+   "hit": 9,
+   "n": 18,
+   "sheet": "sheets/pras-status-2.png"
+  },
+  "common:statdown": {
+   "file": "clips/common-statdown.json",
+   "hit": 0,
+   "n": 20,
+   "sheet": "sheets/pras-stats.png"
+  },
+  "common:statup": {
+   "file": "clips/common-statup.json",
+   "hit": 0,
+   "n": 20,
+   "sheet": "sheets/pras-stats-h114.png"
+  },
+  "common:sun": {
+   "file": "clips/common-sun.json",
+   "hit": 0,
+   "n": 15,
+   "sheet": null
+  },
+  "common:toxic": {
+   "file": "clips/common-toxic.json",
+   "hit": 15,
+   "n": 16,
+   "sheet": "sheets/pras-poison.png"
+  },
+  "common:useitem": {
+   "file": "clips/common-useitem.json",
+   "hit": 0,
+   "n": 24,
+   "sheet": "sheets/custom-use-item.png"
+  },
+  "common:zpower": {
+   "file": "clips/common-zpower.json",
+   "hit": 34,
+   "n": 37,
+   "sheet": "sheets/pras-zpower.png"
+  },
+  "move:airslash": {
+   "file": "clips/move-airslash.json",
+   "hit": 2,
+   "n": 25,
+   "sheet": "sheets/pras-air-slash.png"
+  },
+  "move:aromatherapy": {
+   "file": "clips/move-aromatherapy.json",
+   "hit": 3,
+   "n": 45,
+   "sheet": "sheets/pras-aromatherapy.png"
+  },
+  "move:bravebird": {
+   "file": "clips/move-bravebird.json",
+   "hit": 16,
+   "n": 60,
+   "sheet": "sheets/pras-brave-bird.png"
+  },
+  "move:bulkup": {
+   "file": "clips/move-bulkup.json",
+   "hit": 17,
+   "n": 18,
+   "sheet": "sheets/pras-hone-claws.png"
+  },
+  "move:bulletpunch": {
+   "file": "clips/move-bulletpunch.json",
+   "hit": 0,
+   "n": 10,
+   "sheet": "sheets/pras-strike.png"
+  },
+  "move:calmmind": {
+   "file": "clips/move-calmmind.json",
+   "hit": 0,
+   "n": 25,
+   "sheet": "sheets/pras-screech.png"
+  },
+  "move:closecombat": {
+   "file": "clips/move-closecombat.json",
+   "hit": 3,
+   "n": 37,
+   "sheet": "sheets/pras-strike-2.png"
+  },
+  "move:crunch": {
+   "file": "clips/move-crunch.json",
+   "hit": 5,
+   "n": 15,
+   "sheet": "sheets/pras-bite.png"
+  },
+  "move:curse": {
+   "file": "clips/move-curse.json",
+   "hit": 5,
+   "n": 30,
+   "sheet": "sheets/pras-curse.png"
+  },
+  "move:darkpulse": {
+   "file": "clips/move-darkpulse.json",
+   "hit": 14,
+   "n": 45,
+   "sheet": "sheets/pras-dark-pulse.png"
+  },
+  "move:defog": {
+   "file": "clips/move-defog.json",
+   "hit": 0,
+   "n": 20,
+   "sheet": "sheets/pras-defog.png"
+  },
+  "move:doubleedge": {
+   "file": "clips/move-doubleedge.json",
+   "hit": 12,
+   "n": 30,
+   "sheet": "sheets/pras-strike.png"
+  },
+  "move:dracometeor": {
+   "file": "clips/move-dracometeor.json",
+   "hit": 33,
+   "n": 60,
+   "sheet": "sheets/pras-rock.png"
+  },
+  "move:dragondance": {
+   "file": "clips/move-dragondance.json",
+   "hit": 32,
+   "n": 38,
+   "sheet": "sheets/pras-dragon-dance.png"
+  },
+  "move:dragontail": {
+   "file": "clips/move-dragontail.json",
+   "hit": 8,
+   "n": 20,
+   "sheet": "sheets/pras-dragon-tail.png"
+  },
+  "move:earthpower": {
+   "file": "clips/move-earthpower.json",
+   "hit": 2,
+   "n": 50,
+   "sheet": "sheets/pras-earth-power.png"
+  },
+  "move:earthquake": {
+   "file": "clips/move-earthquake.json",
+   "hit": 9,
+   "n": 55,
+   "sheet": "sheets/pras-rock.png"
+  },
+  "move:eruption": {
+   "file": "clips/move-eruption.json",
+   "hit": 28,
+   "n": 52,
+   "sheet": "sheets/pras-eruption.png"
+  },
+  "move:explosion": {
+   "file": "clips/move-explosion.json",
+   "hit": 14,
+   "n": 65,
+   "sheet": "sheets/pras-explosions.png"
+  },
+  "move:extremespeed": {
+   "file": "clips/move-extremespeed.json",
+   "hit": 18,
+   "n": 35,
+   "sheet": "sheets/pras-strike.png"
+  },
+  "move:facade": {
+   "file": "clips/move-facade.json",
+   "hit": 23,
+   "n": 30,
+   "sheet": "sheets/pras-fake-tears.png"
+  },
+  "move:fakeout": {
+   "file": "clips/move-fakeout.json",
+   "hit": 6,
+   "n": 16,
+   "sheet": "sheets/pras-strike-3.png"
+  },
+  "move:fireblast": {
+   "file": "clips/move-fireblast.json",
+   "hit": 32,
+   "n": 60,
+   "sheet": "sheets/pras-fire.png"
+  },
+  "move:firepunch": {
+   "file": "clips/move-firepunch.json",
+   "hit": 7,
+   "n": 15,
+   "sheet": "sheets/pras-elemental-punch.png"
+  },
+  "move:flamethrower": {
+   "file": "clips/move-flamethrower.json",
+   "hit": 7,
+   "n": 19,
+   "sheet": "sheets/pras-fire.png"
+  },
+  "move:flashcannon": {
+   "file": "clips/move-flashcannon.json",
+   "hit": 25,
+   "n": 48,
+   "sheet": "sheets/pras-flash-cannon.png"
+  },
+  "move:fleurcannon": {
+   "file": "clips/move-fleurcannon.json",
+   "hit": 8,
+   "n": 35,
+   "sheet": "sheets/gen8-fleur-cannon.png"
+  },
+  "move:focusblast": {
+   "file": "clips/move-focusblast.json",
+   "hit": 15,
+   "n": 23,
+   "sheet": "sheets/pras-tri-attack.png"
+  },
+  "move:foulplay": {
+   "file": "clips/move-foulplay.json",
+   "hit": 9,
+   "n": 15,
+   "sheet": "sheets/pras-strike.png"
+  },
+  "move:geomancy": {
+   "file": "clips/move-geomancy.json",
+   "hit": 1,
+   "n": 52,
+   "sheet": "sheets/pras-geomancy.png"
+  },
+  "move:gigadrain": {
+   "file": "clips/move-gigadrain.json",
+   "hit": 1,
+   "n": 50,
+   "sheet": "sheets/pras-giga-drain.png"
+  },
+  "move:glare": {
+   "file": "clips/move-glare.json",
+   "hit": 31,
+   "n": 32,
+   "sheet": "sheets/pras-glare.png"
+  },
+  "move:gyroball": {
+   "file": "clips/move-gyroball.json",
+   "hit": 17,
+   "n": 29,
+   "sheet": "sheets/pras-gyro-ball.png"
+  },
+  "move:haze": {
+   "file": "clips/move-haze.json",
+   "hit": 0,
+   "n": 35,
+   "sheet": "sheets/pras-smokescreen.png"
+  },
+  "move:healbell": {
+   "file": "clips/move-healbell.json",
+   "hit": 3,
+   "n": 32,
+   "sheet": "sheets/pras-heal-bell.png"
+  },
+  "move:healingwish": {
+   "file": "clips/move-healingwish.json",
+   "hit": 20,
+   "n": 23,
+   "sheet": "sheets/pras-healing-wish.png"
+  },
+  "move:heartswap": {
+   "file": "clips/move-heartswap.json",
+   "hit": 0,
+   "n": 38,
+   "sheet": "sheets/pras-swap.png"
+  },
+  "move:heatwave": {
+   "file": "clips/move-heatwave.json",
+   "hit": 8,
+   "n": 30,
+   "sheet": null
+  },
+  "move:heavyslam": {
+   "file": "clips/move-heavyslam.json",
+   "hit": 9,
+   "n": 27,
+   "sheet": "sheets/pras-iron-head.png"
+  },
+  "move:hex": {
+   "file": "clips/move-hex.json",
+   "hit": 0,
+   "n": 28,
+   "sheet": "sheets/pras-grudge.png"
+  },
+  "move:hiddenpower": {
+   "file": "clips/move-hiddenpower.json",
+   "hit": 7,
+   "n": 17,
+   "sheet": "sheets/pras-hidden-power.png"
+  },
+  "move:highjumpkick": {
+   "file": "clips/move-highjumpkick.json",
+   "hit": 14,
+   "n": 30,
+   "sheet": "sheets/pras-strike-2.png"
+  },
+  "move:hornleech": {
+   "file": "clips/move-hornleech.json",
+   "hit": 0,
+   "n": 34,
+   "sheet": "sheets/pras-horn-leech.png"
+  },
+  "move:hurricane": {
+   "file": "clips/move-hurricane.json",
+   "hit": 13,
+   "n": 70,
+   "sheet": "sheets/pras-gust.png"
+  },
+  "move:hydropump": {
+   "file": "clips/move-hydropump.json",
+   "hit": 9,
+   "n": 28,
+   "sheet": "sheets/pras-hydro-pump.png"
+  },
+  "move:icebeam": {
+   "file": "clips/move-icebeam.json",
+   "hit": 5,
+   "n": 28,
+   "sheet": "sheets/pras-ice.png"
+  },
+  "move:icepunch": {
+   "file": "clips/move-icepunch.json",
+   "hit": 5,
+   "n": 18,
+   "sheet": "sheets/pras-elemental-punch.png"
+  },
+  "move:iceshard": {
+   "file": "clips/move-iceshard.json",
+   "hit": 8,
+   "n": 20,
+   "sheet": "sheets/pras-ice-2.png"
+  },
+  "move:iciclecrash": {
+   "file": "clips/move-iciclecrash.json",
+   "hit": 0,
+   "n": 16,
+   "sheet": "sheets/pras-ice-3.png"
+  },
+  "move:ironhead": {
+   "file": "clips/move-ironhead.json",
+   "hit": 8,
+   "n": 16,
+   "sheet": "sheets/pras-iron-head.png"
+  },
+  "move:judgment": {
+   "file": "clips/move-judgment.json",
+   "hit": 6,
+   "n": 44,
+   "sheet": "sheets/pras-judgement.png"
+  },
+  "move:knockoff": {
+   "file": "clips/move-knockoff.json",
+   "hit": 14,
+   "n": 20,
+   "sheet": "sheets/pras-strike-4.png"
+  },
+  "move:leafblade": {
+   "file": "clips/move-leafblade.json",
+   "hit": 11,
+   "n": 25,
+   "sheet": "sheets/pras-grass.png"
+  },
+  "move:leechseed": {
+   "file": "clips/move-leechseed.json",
+   "hit": 11,
+   "n": 40,
+   "sheet": "sheets/pras-leech-seed.png"
+  },
+  "move:lightscreen": {
+   "file": "clips/move-lightscreen.json",
+   "hit": 0,
+   "n": 21,
+   "sheet": "sheets/pras-light-screen.png"
+  },
+  "move:lowkick": {
+   "file": "clips/move-lowkick.json",
+   "hit": 6,
+   "n": 14,
+   "sheet": "sheets/pras-strike-5.png"
+  },
+  "move:magmastorm": {
+   "file": "clips/move-magmastorm.json",
+   "hit": 7,
+   "n": 24,
+   "sheet": "sheets/pras-magma-storm.png"
+  },
+  "move:moonblast": {
+   "file": "clips/move-moonblast.json",
+   "hit": 34,
+   "n": 60,
+   "sheet": "sheets/pras-moonblast.png"
+  },
+  "move:morningsun": {
+   "file": "clips/move-morningsun.json",
+   "hit": 15,
+   "n": 20,
+   "sheet": null
+  },
+  "move:nastyplot": {
+   "file": "clips/move-nastyplot.json",
+   "hit": 0,
+   "n": 30,
+   "sheet": "sheets/pras-nasty-plot.png"
+  },
+  "move:oblivionwing": {
+   "file": "clips/move-oblivionwing.json",
+   "hit": 14,
+   "n": 35,
+   "sheet": "sheets/gen8-moongeist-beam-h140.png"
+  },
+  "move:outrage": {
+   "file": "clips/move-outrage.json",
+   "hit": 22,
+   "n": 28,
+   "sheet": "sheets/pras-fire-2.png"
+  },
+  "move:overheat": {
+   "file": "clips/move-overheat.json",
+   "hit": 20,
+   "n": 30,
+   "sheet": "sheets/pras-fire-3.png"
+  },
+  "move:painsplit": {
+   "file": "clips/move-painsplit.json",
+   "hit": 1,
+   "n": 19,
+   "sheet": "sheets/pras-bide.png"
+  },
+  "move:photongeyser": {
+   "file": "clips/move-photongeyser.json",
+   "hit": 30,
+   "n": 57,
+   "sheet": "sheets/pras-photon-guyser.png"
+  },
+  "move:playrough": {
+   "file": "clips/move-playrough.json",
+   "hit": 5,
+   "n": 65,
+   "sheet": "sheets/pras-love.png"
+  },
+  "move:powerwhip": {
+   "file": "clips/move-powerwhip.json",
+   "hit": 2,
+   "n": 15,
+   "sheet": "sheets/pras-grass-2.png"
+  },
+  "move:precipiceblades": {
+   "file": "clips/move-precipiceblades.json",
+   "hit": 17,
+   "n": 30,
+   "sheet": "sheets/gen8-precipice-blades.png"
+  },
+  "move:protect": {
+   "file": "clips/move-protect.json",
+   "hit": 0,
+   "n": 21,
+   "sheet": "sheets/pras-protect.png"
+  },
+  "move:psychic": {
+   "file": "clips/move-psychic.json",
+   "hit": 11,
+   "n": 25,
+   "sheet": null
+  },
+  "move:psyshock": {
+   "file": "clips/move-psyshock.json",
+   "hit": 13,
+   "n": 25,
+   "sheet": "sheets/pras-swords-dance-signal-beam.png"
+  },
+  "move:pursuit": {
+   "file": "clips/move-pursuit.json",
+   "hit": 10,
+   "n": 45,
+   "sheet": "sheets/pras-shadow-sneak.png"
+  },
+  "move:rapidspin": {
+   "file": "clips/move-rapidspin.json",
+   "hit": 4,
+   "n": 22,
+   "sheet": "sheets/pras-dragon-dance.png"
+  },
+  "move:recover": {
+   "file": "clips/move-recover.json",
+   "hit": 19,
+   "n": 20,
+   "sheet": "sheets/pras-recovery.png"
+  },
+  "move:refresh": {
+   "file": "clips/move-refresh.json",
+   "hit": 14,
+   "n": 15,
+   "sheet": "sheets/pras-recovery-2.png"
+  },
+  "move:rest": {
+   "file": "clips/move-rest.json",
+   "hit": 0,
+   "n": 11,
+   "sheet": "sheets/pras-slack-off.png"
+  },
+  "move:roar": {
+   "file": "clips/move-roar.json",
+   "hit": 16,
+   "n": 21,
+   "sheet": "sheets/pras-roar.png"
+  },
+  "move:rockpolish": {
+   "file": "clips/move-rockpolish.json",
+   "hit": 13,
+   "n": 22,
+   "sheet": "sheets/pras-rock-polish.png"
+  },
+  "move:rocktomb": {
+   "file": "clips/move-rocktomb.json",
+   "hit": 6,
+   "n": 41,
+   "sheet": "sheets/pras-rock-2.png"
+  },
+  "move:roost": {
+   "file": "clips/move-roost.json",
+   "hit": 3,
+   "n": 25,
+   "sheet": "sheets/pras-roost.png"
+  },
+  "move:sacredfire": {
+   "file": "clips/move-sacredfire.json",
+   "hit": 24,
+   "n": 40,
+   "sheet": "sheets/pras-fire-4.png"
+  },
+  "move:sacredsword": {
+   "file": "clips/move-sacredsword.json",
+   "hit": 10,
+   "n": 25,
+   "sheet": "sheets/pras-sacred-sword.png"
+  },
+  "move:scald": {
+   "file": "clips/move-scald.json",
+   "hit": 7,
+   "n": 20,
+   "sheet": "sheets/pras-scald.png"
+  },
+  "move:seismictoss": {
+   "file": "clips/move-seismictoss.json",
+   "hit": 60,
+   "n": 67,
+   "sheet": "sheets/pras-seismic-toss.png"
+  },
+  "move:shadowball": {
+   "file": "clips/move-shadowball.json",
+   "hit": 27,
+   "n": 40,
+   "sheet": "sheets/pras-shadow-ball.png"
+  },
+  "move:shadowclaw": {
+   "file": "clips/move-shadowclaw.json",
+   "hit": 0,
+   "n": 12,
+   "sheet": "sheets/pras-shadow-claw.png"
+  },
+  "move:shadowsneak": {
+   "file": "clips/move-shadowsneak.json",
+   "hit": 17,
+   "n": 33,
+   "sheet": "sheets/pras-shadow-sneak.png"
+  },
+  "move:slackoff": {
+   "file": "clips/move-slackoff.json",
+   "hit": 1,
+   "n": 19,
+   "sheet": "sheets/pras-slack-off-2.png"
+  },
+  "move:sleeptalk": {
+   "file": "clips/move-sleeptalk.json",
+   "hit": 0,
+   "n": 12,
+   "sheet": "sheets/pras-sleep-talk.png"
+  },
+  "move:sludgebomb": {
+   "file": "clips/move-sludgebomb.json",
+   "hit": 12,
+   "n": 30,
+   "sheet": "sheets/pras-sludge-bomb.png"
+  },
+  "move:sludgewave": {
+   "file": "clips/move-sludgewave.json",
+   "hit": 25,
+   "n": 43,
+   "sheet": "sheets/pras-surf.png"
+  },
+  "move:smartstrike": {
+   "file": "clips/move-smartstrike.json",
+   "hit": 34,
+   "n": 46,
+   "sheet": "sheets/pras-lock-on.png"
+  },
+  "move:softboiled": {
+   "file": "clips/move-softboiled.json",
+   "hit": 15,
+   "n": 30,
+   "sheet": "sheets/pras-soft-boil.png"
+  },
+  "move:spectralthief": {
+   "file": "clips/move-spectralthief.json",
+   "hit": 41,
+   "n": 95,
+   "sheet": "sheets/pras-spectral-thief.png"
+  },
+  "move:spikes": {
+   "file": "clips/move-spikes.json",
+   "hit": 4,
+   "n": 30,
+   "sheet": "sheets/pras-spikes.png"
+  },
+  "move:stealthrock": {
+   "file": "clips/move-stealthrock.json",
+   "hit": 7,
+   "n": 40,
+   "sheet": "sheets/pras-stealth-rock.png"
+  },
+  "move:stoneedge": {
+   "file": "clips/move-stoneedge.json",
+   "hit": 11,
+   "n": 35,
+   "sheet": "sheets/pras-stealth-rock.png"
+  },
+  "move:substitute": {
+   "file": "clips/move-substitute.json",
+   "hit": 12,
+   "n": 14,
+   "sheet": "sheets/pras-substitute.png"
+  },
+  "move:suckerpunch": {
+   "file": "clips/move-suckerpunch.json",
+   "hit": 16,
+   "n": 25,
+   "sheet": "sheets/pras-strike.png"
+  },
+  "move:sunsteelstrike": {
+   "file": "clips/move-sunsteelstrike.json",
+   "hit": 26,
+   "n": 43,
+   "sheet": "sheets/gen8-sunsteel-strike.png"
+  },
+  "move:superpower": {
+   "file": "clips/move-superpower.json",
+   "hit": 20,
+   "n": 26,
+   "sheet": "sheets/pras-strike-4.png"
+  },
+  "move:surf": {
+   "file": "clips/move-surf.json",
+   "hit": 25,
+   "n": 43,
+   "sheet": "sheets/pras-surf.png"
+  },
+  "move:swordsdance": {
+   "file": "clips/move-swordsdance.json",
+   "hit": 15,
+   "n": 24,
+   "sheet": "sheets/pras-swords-dance-signal-beam-2.png"
+  },
+  "move:taunt": {
+   "file": "clips/move-taunt.json",
+   "hit": 14,
+   "n": 34,
+   "sheet": "sheets/pras-taunt.png"
+  },
+  "move:thousandarrows": {
+   "file": "clips/move-thousandarrows.json",
+   "hit": 32,
+   "n": 82,
+   "sheet": "sheets/pras-thousandwa.png"
+  },
+  "move:thunder": {
+   "file": "clips/move-thunder.json",
+   "hit": 34,
+   "n": 46,
+   "sheet": "sheets/pras-electric.png"
+  },
+  "move:thunderbolt": {
+   "file": "clips/move-thunderbolt.json",
+   "hit": 2,
+   "n": 27,
+   "sheet": "sheets/pras-electric.png"
+  },
+  "move:thunderwave": {
+   "file": "clips/move-thunderwave.json",
+   "hit": 2,
+   "n": 16,
+   "sheet": "sheets/pras-electric-2.png"
+  },
+  "move:toxic": {
+   "file": "clips/move-toxic.json",
+   "hit": 4,
+   "n": 16,
+   "sheet": "sheets/pras-poison.png"
+  },
+  "move:toxicspikes": {
+   "file": "clips/move-toxicspikes.json",
+   "hit": 4,
+   "n": 30,
+   "sheet": "sheets/pras-spikes.png"
+  },
+  "move:transform": {
+   "file": "clips/move-transform.json",
+   "hit": 5,
+   "n": 15,
+   "sheet": null
+  },
+  "move:trick": {
+   "file": "clips/move-trick.json",
+   "hit": 0,
+   "n": 20,
+   "sheet": "sheets/pras-trick.png"
+  },
+  "move:trickroom": {
+   "file": "clips/move-trickroom.json",
+   "hit": 0,
+   "n": 40,
+   "sheet": null
+  },
+  "move:uturn": {
+   "file": "clips/move-uturn.json",
+   "hit": 14,
+   "n": 28,
+   "sheet": "sheets/pras-u-turn.png"
+  },
+  "move:voltswitch": {
+   "file": "clips/move-voltswitch.json",
+   "hit": 17,
+   "n": 26,
+   "sheet": "sheets/pras-electric-3.png"
+  },
+  "move:watershuriken": {
+   "file": "clips/move-watershuriken.json",
+   "hit": 8,
+   "n": 12,
+   "sheet": "sheets/pras-water-shuriken.png"
+  },
+  "move:whirlwind": {
+   "file": "clips/move-whirlwind.json",
+   "hit": 18,
+   "n": 63,
+   "sheet": "sheets/pras-twister.png"
+  },
+  "move:willowisp": {
+   "file": "clips/move-willowisp.json",
+   "hit": 19,
+   "n": 30,
+   "sheet": "sheets/pras-will-o-wisp.png"
+  },
+  "move:wish": {
+   "file": "clips/move-wish.json",
+   "hit": 0,
+   "n": 20,
+   "sheet": "sheets/pras-wish.png"
+  },
+  "move:zenheadbutt": {
+   "file": "clips/move-zenheadbutt.json",
+   "hit": 9,
+   "n": 16,
+   "sheet": "sheets/pras-strike-h270.png"
+  },
+  "oppmove:closecombat": {
+   "file": "clips/oppmove-closecombat.json",
+   "hit": 3,
+   "n": 37,
+   "sheet": "sheets/pras-strike-2.png"
+  },
+  "oppmove:darkpulse": {
+   "file": "clips/oppmove-darkpulse.json",
+   "hit": 15,
+   "n": 45,
+   "sheet": "sheets/pras-dark-pulse.png"
+  },
+  "oppmove:dragontail": {
+   "file": "clips/oppmove-dragontail.json",
+   "hit": 11,
+   "n": 20,
+   "sheet": "sheets/pras-dragon-tail.png"
+  },
+  "oppmove:eruption": {
+   "file": "clips/oppmove-eruption.json",
+   "hit": 31,
+   "n": 52,
+   "sheet": "sheets/pras-eruption-2.png"
+  },
+  "oppmove:extremespeed": {
+   "file": "clips/oppmove-extremespeed.json",
+   "hit": 18,
+   "n": 35,
+   "sheet": "sheets/pras-strike.png"
+  },
+  "oppmove:fireblast": {
+   "file": "clips/oppmove-fireblast.json",
+   "hit": 32,
+   "n": 60,
+   "sheet": "sheets/pras-fire.png"
+  },
+  "oppmove:flamethrower": {
+   "file": "clips/oppmove-flamethrower.json",
+   "hit": 8,
+   "n": 20,
+   "sheet": "sheets/pras-fire.png"
+  },
+  "oppmove:gigadrain": {
+   "file": "clips/oppmove-gigadrain.json",
+   "hit": 1,
+   "n": 50,
+   "sheet": "sheets/pras-giga-drain.png"
+  },
+  "oppmove:glare": {
+   "file": "clips/oppmove-glare.json",
+   "hit": 31,
+   "n": 32,
+   "sheet": "sheets/pras-glare.png"
+  },
+  "oppmove:healbell": {
+   "file": "clips/oppmove-healbell.json",
+   "hit": 3,
+   "n": 32,
+   "sheet": "sheets/pras-heal-bell.png"
+  },
+  "oppmove:heartswap": {
+   "file": "clips/oppmove-heartswap.json",
+   "hit": 0,
+   "n": 38,
+   "sheet": "sheets/pras-swap.png"
+  },
+  "oppmove:heatwave": {
+   "file": "clips/oppmove-heatwave.json",
+   "hit": 7,
+   "n": 30,
+   "sheet": null
+  },
+  "oppmove:highjumpkick": {
+   "file": "clips/oppmove-highjumpkick.json",
+   "hit": 14,
+   "n": 30,
+   "sheet": "sheets/pras-strike-2.png"
+  },
+  "oppmove:hornleech": {
+   "file": "clips/oppmove-hornleech.json",
+   "hit": 0,
+   "n": 34,
+   "sheet": "sheets/pras-horn-leech.png"
+  },
+  "oppmove:hurricane": {
+   "file": "clips/oppmove-hurricane.json",
+   "hit": 12,
+   "n": 70,
+   "sheet": "sheets/pras-gust.png"
+  },
+  "oppmove:hydropump": {
+   "file": "clips/oppmove-hydropump.json",
+   "hit": 12,
+   "n": 28,
+   "sheet": "sheets/pras-hydro-pump.png"
+  },
+  "oppmove:icebeam": {
+   "file": "clips/oppmove-icebeam.json",
+   "hit": 5,
+   "n": 28,
+   "sheet": "sheets/pras-ice.png"
+  },
+  "oppmove:iceshard": {
+   "file": "clips/oppmove-iceshard.json",
+   "hit": 8,
+   "n": 20,
+   "sheet": "sheets/pras-ice-2.png"
+  },
+  "oppmove:ironhead": {
+   "file": "clips/oppmove-ironhead.json",
+   "hit": 8,
+   "n": 16,
+   "sheet": "sheets/pras-iron-head.png"
+  },
+  "oppmove:leafblade": {
+   "file": "clips/oppmove-leafblade.json",
+   "hit": 12,
+   "n": 27,
+   "sheet": "sheets/pras-grass.png"
+  },
+  "oppmove:leechseed": {
+   "file": "clips/oppmove-leechseed.json",
+   "hit": 10,
+   "n": 40,
+   "sheet": "sheets/pras-leech-seed.png"
+  },
+  "oppmove:lightscreen": {
+   "file": "clips/oppmove-lightscreen.json",
+   "hit": 0,
+   "n": 21,
+   "sheet": "sheets/pras-light-screen.png"
+  },
+  "oppmove:lowkick": {
+   "file": "clips/oppmove-lowkick.json",
+   "hit": 6,
+   "n": 14,
+   "sheet": "sheets/pras-strike-5.png"
+  },
+  "oppmove:moonblast": {
+   "file": "clips/oppmove-moonblast.json",
+   "hit": 34,
+   "n": 60,
+   "sheet": "sheets/pras-moonblast.png"
+  },
+  "oppmove:oblivionwing": {
+   "file": "clips/oppmove-oblivionwing.json",
+   "hit": 34,
+   "n": 35,
+   "sheet": "sheets/gen8-moongeist-beam-h140.png"
+  },
+  "oppmove:outrage": {
+   "file": "clips/oppmove-outrage.json",
+   "hit": 22,
+   "n": 28,
+   "sheet": "sheets/pras-fire-2.png"
+  },
+  "oppmove:photongeyser": {
+   "file": "clips/oppmove-photongeyser.json",
+   "hit": 30,
+   "n": 57,
+   "sheet": "sheets/pras-photon-guyser.png"
+  },
+  "oppmove:powerwhip": {
+   "file": "clips/oppmove-powerwhip.json",
+   "hit": 2,
+   "n": 15,
+   "sheet": "sheets/pras-grass-2.png"
+  },
+  "oppmove:protect": {
+   "file": "clips/oppmove-protect.json",
+   "hit": 1,
+   "n": 21,
+   "sheet": "sheets/pras-protect.png"
+  },
+  "oppmove:pursuit": {
+   "file": "clips/oppmove-pursuit.json",
+   "hit": 10,
+   "n": 45,
+   "sheet": "sheets/pras-shadow-sneak.png"
+  },
+  "oppmove:roar": {
+   "file": "clips/oppmove-roar.json",
+   "hit": 16,
+   "n": 21,
+   "sheet": "sheets/pras-roar.png"
+  },
+  "oppmove:sacredfire": {
+   "file": "clips/oppmove-sacredfire.json",
+   "hit": 15,
+   "n": 40,
+   "sheet": "sheets/pras-fire-4.png"
+  },
+  "oppmove:sacredsword": {
+   "file": "clips/oppmove-sacredsword.json",
+   "hit": 11,
+   "n": 25,
+   "sheet": "sheets/pras-sacred-sword.png"
+  },
+  "oppmove:scald": {
+   "file": "clips/oppmove-scald.json",
+   "hit": 7,
+   "n": 20,
+   "sheet": "sheets/pras-scald.png"
+  },
+  "oppmove:seismictoss": {
+   "file": "clips/oppmove-seismictoss.json",
+   "hit": 7,
+   "n": 66,
+   "sheet": "sheets/pras-seismic-toss.png"
+  },
+  "oppmove:shadowball": {
+   "file": "clips/oppmove-shadowball.json",
+   "hit": 27,
+   "n": 40,
+   "sheet": "sheets/pras-shadow-ball.png"
+  },
+  "oppmove:shadowsneak": {
+   "file": "clips/oppmove-shadowsneak.json",
+   "hit": 17,
+   "n": 33,
+   "sheet": "sheets/pras-shadow-sneak.png"
+  },
+  "oppmove:slackoff": {
+   "file": "clips/oppmove-slackoff.json",
+   "hit": 13,
+   "n": 19,
+   "sheet": "sheets/pras-slack-off-2.png"
+  },
+  "oppmove:sludgebomb": {
+   "file": "clips/oppmove-sludgebomb.json",
+   "hit": 12,
+   "n": 30,
+   "sheet": "sheets/pras-sludge-bomb.png"
+  },
+  "oppmove:sludgewave": {
+   "file": "clips/oppmove-sludgewave.json",
+   "hit": 0,
+   "n": 43,
+   "sheet": null
+  },
+  "oppmove:smartstrike": {
+   "file": "clips/oppmove-smartstrike.json",
+   "hit": 33,
+   "n": 46,
+   "sheet": "sheets/pras-lock-on.png"
+  },
+  "oppmove:spikes": {
+   "file": "clips/oppmove-spikes.json",
+   "hit": 2,
+   "n": 31,
+   "sheet": "sheets/pras-spikes.png"
+  },
+  "oppmove:stealthrock": {
+   "file": "clips/oppmove-stealthrock.json",
+   "hit": 8,
+   "n": 40,
+   "sheet": "sheets/pras-stealth-rock.png"
+  },
+  "oppmove:substitute": {
+   "file": "clips/oppmove-substitute.json",
+   "hit": 12,
+   "n": 14,
+   "sheet": "sheets/pras-substitute.png"
+  },
+  "oppmove:surf": {
+   "file": "clips/oppmove-surf.json",
+   "hit": 0,
+   "n": 43,
+   "sheet": null
+  },
+  "oppmove:taunt": {
+   "file": "clips/oppmove-taunt.json",
+   "hit": 14,
+   "n": 34,
+   "sheet": "sheets/pras-taunt.png"
+  },
+  "oppmove:toxicspikes": {
+   "file": "clips/oppmove-toxicspikes.json",
+   "hit": 2,
+   "n": 31,
+   "sheet": "sheets/pras-spikes.png"
+  },
+  "oppmove:voltswitch": {
+   "file": "clips/oppmove-voltswitch.json",
+   "hit": 17,
+   "n": 26,
+   "sheet": "sheets/pras-electric-3.png"
+  },
+  "oppmove:zenheadbutt": {
+   "file": "clips/oppmove-zenheadbutt.json",
+   "hit": 9,
+   "n": 16,
+   "sheet": "sheets/pras-strike-h270.png"
+  }
+ },
+ "commons": {
+  "attract": "common:attract",
+  "burn": "common:burn",
+  "confusion": "common:confusion",
+  "frozen": "common:frozen",
+  "hail": "common:hail",
+  "healthdown": "common:healthdown",
+  "healthup": "common:healthup",
+  "megaevolution": "common:megaevolution",
+  "paralysis": "common:paralysis",
+  "poison": "common:poison",
+  "protect": "common:protect",
+  "rain": "common:rain",
+  "sandstorm": "common:sandstorm",
+  "sleep": "common:sleep",
+  "statdown": "common:statdown",
+  "statup": "common:statup",
+  "sun": "common:sun",
+  "toxic": "common:toxic",
+  "useitem": "common:useitem",
+  "zpower": "common:zpower"
+ },
+ "fps": 20,
+ "moves": {
+  "airslash": {
+   "move": "move:airslash"
+  },
+  "aromatherapy": {
+   "move": "move:aromatherapy"
+  },
+  "bravebird": {
+   "move": "move:bravebird"
+  },
+  "bulkup": {
+   "move": "move:bulkup"
+  },
+  "bulletpunch": {
+   "move": "move:bulletpunch"
+  },
+  "calmmind": {
+   "move": "move:calmmind"
+  },
+  "closecombat": {
+   "move": "move:closecombat",
+   "opp": "oppmove:closecombat"
+  },
+  "crunch": {
+   "move": "move:crunch"
+  },
+  "curse": {
+   "move": "move:curse"
+  },
+  "darkpulse": {
+   "move": "move:darkpulse",
+   "opp": "oppmove:darkpulse"
+  },
+  "defog": {
+   "move": "move:defog"
+  },
+  "doubleedge": {
+   "move": "move:doubleedge"
+  },
+  "dracometeor": {
+   "move": "move:dracometeor"
+  },
+  "dragondance": {
+   "move": "move:dragondance"
+  },
+  "dragontail": {
+   "move": "move:dragontail",
+   "opp": "oppmove:dragontail"
+  },
+  "earthpower": {
+   "move": "move:earthpower"
+  },
+  "earthquake": {
+   "move": "move:earthquake"
+  },
+  "eruption": {
+   "move": "move:eruption",
+   "opp": "oppmove:eruption"
+  },
+  "explosion": {
+   "move": "move:explosion"
+  },
+  "extremespeed": {
+   "move": "move:extremespeed",
+   "opp": "oppmove:extremespeed"
+  },
+  "facade": {
+   "move": "move:facade"
+  },
+  "fakeout": {
+   "move": "move:fakeout"
+  },
+  "fireblast": {
+   "move": "move:fireblast",
+   "opp": "oppmove:fireblast"
+  },
+  "firepunch": {
+   "move": "move:firepunch"
+  },
+  "flamethrower": {
+   "move": "move:flamethrower",
+   "opp": "oppmove:flamethrower"
+  },
+  "flashcannon": {
+   "move": "move:flashcannon"
+  },
+  "fleurcannon": {
+   "move": "move:fleurcannon"
+  },
+  "focusblast": {
+   "move": "move:focusblast"
+  },
+  "foulplay": {
+   "move": "move:foulplay"
+  },
+  "geomancy": {
+   "move": "move:geomancy"
+  },
+  "gigadrain": {
+   "move": "move:gigadrain",
+   "opp": "oppmove:gigadrain"
+  },
+  "glare": {
+   "move": "move:glare",
+   "opp": "oppmove:glare"
+  },
+  "gyroball": {
+   "move": "move:gyroball"
+  },
+  "haze": {
+   "move": "move:haze"
+  },
+  "healbell": {
+   "move": "move:healbell",
+   "opp": "oppmove:healbell"
+  },
+  "healingwish": {
+   "move": "move:healingwish"
+  },
+  "heartswap": {
+   "move": "move:heartswap",
+   "opp": "oppmove:heartswap"
+  },
+  "heatwave": {
+   "move": "move:heatwave",
+   "opp": "oppmove:heatwave"
+  },
+  "heavyslam": {
+   "move": "move:heavyslam"
+  },
+  "hex": {
+   "move": "move:hex"
+  },
+  "hiddenpower": {
+   "move": "move:hiddenpower"
+  },
+  "highjumpkick": {
+   "move": "move:highjumpkick",
+   "opp": "oppmove:highjumpkick"
+  },
+  "hornleech": {
+   "move": "move:hornleech",
+   "opp": "oppmove:hornleech"
+  },
+  "hurricane": {
+   "move": "move:hurricane",
+   "opp": "oppmove:hurricane"
+  },
+  "hydropump": {
+   "move": "move:hydropump",
+   "opp": "oppmove:hydropump"
+  },
+  "icebeam": {
+   "move": "move:icebeam",
+   "opp": "oppmove:icebeam"
+  },
+  "icepunch": {
+   "move": "move:icepunch"
+  },
+  "iceshard": {
+   "move": "move:iceshard",
+   "opp": "oppmove:iceshard"
+  },
+  "iciclecrash": {
+   "move": "move:iciclecrash"
+  },
+  "ironhead": {
+   "move": "move:ironhead",
+   "opp": "oppmove:ironhead"
+  },
+  "judgment": {
+   "move": "move:judgment"
+  },
+  "knockoff": {
+   "move": "move:knockoff"
+  },
+  "leafblade": {
+   "move": "move:leafblade",
+   "opp": "oppmove:leafblade"
+  },
+  "leechseed": {
+   "move": "move:leechseed",
+   "opp": "oppmove:leechseed"
+  },
+  "lightscreen": {
+   "move": "move:lightscreen",
+   "opp": "oppmove:lightscreen"
+  },
+  "lowkick": {
+   "move": "move:lowkick",
+   "opp": "oppmove:lowkick"
+  },
+  "magmastorm": {
+   "move": "move:magmastorm"
+  },
+  "moonblast": {
+   "move": "move:moonblast",
+   "opp": "oppmove:moonblast"
+  },
+  "morningsun": {
+   "move": "move:morningsun"
+  },
+  "nastyplot": {
+   "move": "move:nastyplot"
+  },
+  "oblivionwing": {
+   "move": "move:oblivionwing",
+   "opp": "oppmove:oblivionwing"
+  },
+  "outrage": {
+   "move": "move:outrage",
+   "opp": "oppmove:outrage"
+  },
+  "overheat": {
+   "move": "move:overheat"
+  },
+  "painsplit": {
+   "move": "move:painsplit"
+  },
+  "photongeyser": {
+   "move": "move:photongeyser",
+   "opp": "oppmove:photongeyser"
+  },
+  "playrough": {
+   "move": "move:playrough"
+  },
+  "powerwhip": {
+   "move": "move:powerwhip",
+   "opp": "oppmove:powerwhip"
+  },
+  "precipiceblades": {
+   "move": "move:precipiceblades"
+  },
+  "protect": {
+   "move": "move:protect",
+   "opp": "oppmove:protect"
+  },
+  "psychic": {
+   "move": "move:psychic"
+  },
+  "psyshock": {
+   "move": "move:psyshock"
+  },
+  "pursuit": {
+   "move": "move:pursuit",
+   "opp": "oppmove:pursuit"
+  },
+  "rapidspin": {
+   "move": "move:rapidspin"
+  },
+  "recover": {
+   "move": "move:recover"
+  },
+  "refresh": {
+   "move": "move:refresh"
+  },
+  "rest": {
+   "move": "move:rest"
+  },
+  "roar": {
+   "move": "move:roar",
+   "opp": "oppmove:roar"
+  },
+  "rockpolish": {
+   "move": "move:rockpolish"
+  },
+  "rocktomb": {
+   "move": "move:rocktomb"
+  },
+  "roost": {
+   "move": "move:roost"
+  },
+  "sacredfire": {
+   "move": "move:sacredfire",
+   "opp": "oppmove:sacredfire"
+  },
+  "sacredsword": {
+   "move": "move:sacredsword",
+   "opp": "oppmove:sacredsword"
+  },
+  "scald": {
+   "move": "move:scald",
+   "opp": "oppmove:scald"
+  },
+  "seismictoss": {
+   "move": "move:seismictoss",
+   "opp": "oppmove:seismictoss"
+  },
+  "shadowball": {
+   "move": "move:shadowball",
+   "opp": "oppmove:shadowball"
+  },
+  "shadowclaw": {
+   "move": "move:shadowclaw"
+  },
+  "shadowsneak": {
+   "move": "move:shadowsneak",
+   "opp": "oppmove:shadowsneak"
+  },
+  "slackoff": {
+   "move": "move:slackoff",
+   "opp": "oppmove:slackoff"
+  },
+  "sleeptalk": {
+   "move": "move:sleeptalk"
+  },
+  "sludgebomb": {
+   "move": "move:sludgebomb",
+   "opp": "oppmove:sludgebomb"
+  },
+  "sludgewave": {
+   "move": "move:sludgewave",
+   "opp": "oppmove:sludgewave"
+  },
+  "smartstrike": {
+   "move": "move:smartstrike",
+   "opp": "oppmove:smartstrike"
+  },
+  "softboiled": {
+   "move": "move:softboiled"
+  },
+  "spectralthief": {
+   "move": "move:spectralthief"
+  },
+  "spikes": {
+   "move": "move:spikes",
+   "opp": "oppmove:spikes"
+  },
+  "stealthrock": {
+   "move": "move:stealthrock",
+   "opp": "oppmove:stealthrock"
+  },
+  "stoneedge": {
+   "move": "move:stoneedge"
+  },
+  "substitute": {
+   "move": "move:substitute",
+   "opp": "oppmove:substitute"
+  },
+  "suckerpunch": {
+   "move": "move:suckerpunch"
+  },
+  "sunsteelstrike": {
+   "move": "move:sunsteelstrike"
+  },
+  "superpower": {
+   "move": "move:superpower"
+  },
+  "surf": {
+   "move": "move:surf",
+   "opp": "oppmove:surf"
+  },
+  "swordsdance": {
+   "move": "move:swordsdance"
+  },
+  "taunt": {
+   "move": "move:taunt",
+   "opp": "oppmove:taunt"
+  },
+  "thousandarrows": {
+   "move": "move:thousandarrows"
+  },
+  "thunder": {
+   "move": "move:thunder"
+  },
+  "thunderbolt": {
+   "move": "move:thunderbolt"
+  },
+  "thunderwave": {
+   "move": "move:thunderwave"
+  },
+  "toxic": {
+   "move": "move:toxic"
+  },
+  "toxicspikes": {
+   "move": "move:toxicspikes",
+   "opp": "oppmove:toxicspikes"
+  },
+  "transform": {
+   "move": "move:transform"
+  },
+  "trick": {
+   "move": "move:trick"
+  },
+  "trickroom": {
+   "move": "move:trickroom"
+  },
+  "uturn": {
+   "move": "move:uturn"
+  },
+  "voltswitch": {
+   "move": "move:voltswitch",
+   "opp": "oppmove:voltswitch"
+  },
+  "watershuriken": {
+   "move": "move:watershuriken"
+  },
+  "whirlwind": {
+   "move": "move:whirlwind"
+  },
+  "willowisp": {
+   "move": "move:willowisp"
+  },
+  "wish": {
+   "move": "move:wish"
+  },
+  "zenheadbutt": {
+   "move": "move:zenheadbutt",
+   "opp": "oppmove:zenheadbutt"
+  }
+ },
+ "source": "https://eeveeexpo.com/resources/1480/",
+ "v": 1
+}
